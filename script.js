@@ -1,5 +1,7 @@
 // Level 1: Warm-up Tasks
 
+console.log("Level 1: Warm-up Tasks");
+
 // Map: Multiply each number by 3
 const numbers = [1, 2, 3, 4, 5];
 let multipliedBy3 = numbers.map((item) => {
@@ -25,6 +27,8 @@ fruits.forEach((item) => {
 
 
 // Level 2: Real-World Style Tasks
+console.log("Level 2: Real-World Style Tasks");
+
 
 // Map: Extract only names
 const users = [
@@ -61,6 +65,8 @@ console.log("Task 6: Found Product:", foundProduct);
 
 // Level 3: Logic-Thinking Tasks
 
+console.log("Level 3: Logic-Thinking Tasks");
+
 // every: Check if all scores are above 50
 const scores = [70, 85, 90, 60];
 let allAbove50 = scores.every((item) => {
@@ -78,6 +84,8 @@ console.log("Task 8: Has Gmail account?:", hasGmail);
 
 
 // Combined Methods Challenge
+console.log("Combined Methods Challenge");
+
 const students = [
     { name: "Ali", marks: 80 },
     { name: "Sara", marks: 45 },
@@ -104,6 +112,8 @@ let passingNames = students
 console.log("Task 9: Passing Names (chained):", passingNames);
 
 // Bonus: Additional Combined Method Examples
+
+console.log("Bonus: Additional Combined Method Examples");
 
 // Get total marks of all passing students
 let totalMarksOfPassing = students
